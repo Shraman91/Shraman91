@@ -82,3 +82,6 @@ When I'm not coding you can find me getting humbled by Dark Souls, throwing roun
 [ENTER THE REPOSITORIES](https://github.com/Shraman91?tab=repositories)
 
 </div>
+
+
+![Profile Views](https://komarev.com/ghpvc/?username=Shraman91&color=blueviolet&style=flat-square&label=Profile+Views)
